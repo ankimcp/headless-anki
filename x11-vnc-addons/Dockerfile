@@ -1,7 +1,7 @@
-ARG X11_TAG=ghcr.io/ankimcp/headless-anki:x11-vnc-v1.9.0
+ARG X11_TAG=ghcr.io/ankimcp/headless-anki:x11-vnc-v1.10.0
 FROM ${X11_TAG}
 
-ARG ANKI_VERSION=26.9.4
+ARG ANKI_VERSION=26.9.5
 ARG ADDON_IDS=""
 
 # Install addons if specified (version format: 26.5 -> 260500)
